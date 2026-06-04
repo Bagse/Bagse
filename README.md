@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Arón Gómez and I'm a React Front End Developer, from Peru.</p>
+<p align="left">My name is Arón Gómez and I'm a React Front End Developer</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 1998<br>📚 I'm currently learning Astro, Typescript<br>🎯 Goals: Getting my first IT job<br>🎲 Fun fact: The first website in history is still online</p>
+<p align="left">✨ Creating bugs since forever<br>📚 I'm currently learning Astro, Typescript<br>🎯 Goals: Getting my first IT job<br>🎲 Fun fact: The first website in history is still online</p>
 
 ###
 
