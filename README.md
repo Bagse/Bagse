@@ -1,64 +1,66 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=bagse&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102260190%3Fu%3D93c5619fe2a1185834ce124b98570228ac4bfaaf%26v%3D4" alt="bagse hero visual" />
+</p>
 
-###
+<p align="center"><b>Arón Gómez</b> · Front End Developer<br/><sub>React Front End Developer.</sub></p>
 
-<p align="left">My name is Arón Gómez and I'm a React Front End Developer</p>
+<p align="center"><a href="https://github.com/bagse">GitHub</a> · <a href="https://brian-gomez-portfolio.netlify.app/">Website</a></p>
 
-###
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-<h2 align="left">About me</h2>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=bagse&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102260190%3Fu%3D93c5619fe2a1185834ce124b98570228ac4bfaaf%26v%3D4" alt="bagse projects visual" />
+</p>
 
-###
+- [encriptador-de-texto-challenge](https://github.com/Bagse/encriptador-de-texto-challenge) · ★ 3 — Challenge Encriptador de texto de Alura Latam + Oracle
+- [Agenda-app](https://github.com/Bagse/Agenda-app) · ★ 2 — Agenda app
+- [Mi-Portafolio](https://github.com/Bagse/Mi-Portafolio) · ★ 2 — Challenge Oracle + alura latam sobre hacer un Portafolio
+- [curiosiquiz](https://github.com/Bagse/curiosiquiz) · ★ 1 — quiz-game with typescript
+- [nfthub](https://github.com/Bagse/nfthub) · ★ 1
+- [exploralocal](https://github.com/Bagse/exploralocal) · ★ 1
 
-<p align="left">✨ Creating bugs since forever<br>📚 I'm currently learning Astro, Typescript<br>🎲 Fun fact: The first website in history is still online</p>
+</details>
 
-###
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-<h2 align="left">I code with</h2>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=bagse&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102260190%3Fu%3D93c5619fe2a1185834ce124b98570228ac4bfaaf%26v%3D4" alt="bagse stack visual" />
+</p>
 
-###
+</details>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-</div>
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-###
+<b>47</b> public repositories, <b>14</b> stars, <b>155</b> contributions in the last year, a longest streak of <b>5</b> days and <b>3</b> followers.
 
-<h2 align="left">Social Media</h2>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=bagse&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102260190%3Fu%3D93c5619fe2a1185834ce124b98570228ac4bfaaf%26v%3D4" alt="bagse stats visual" />
+</p>
 
-###
+</details>
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/brian-ar%C3%B3n-g%C3%B3mez-sequeiros/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="40" alt="linkedin logo"  />
-  </a>
-</div>
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-###
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=bagse&theme=neon" alt="bagse contribution activity" />
+</p>
 
-<div align="centert">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=Bagse" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=Bagse" height="150" alt="languages graph"  />
-</div>
+</details>
 
-###
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-<div align="center">
-  <img src="https://profile-counter.glitch.me/Bagse/count.svg?"  />
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=bagse&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F102260190%3Fu%3D93c5619fe2a1185834ce124b98570228ac4bfaaf%26v%3D4" alt="bagse social visual" />
+</p>
 
-###
+</details>
